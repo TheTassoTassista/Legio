@@ -17,6 +17,7 @@ on:
   push:
     branches:
       - main
+      - ci/source-download-reliability
 
 permissions:
   contents: read
